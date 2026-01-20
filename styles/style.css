@@ -98,12 +98,10 @@ nav ul li a {
     left: 65%;
     transform: translate(-135%, -55%);
 }
-
 .description {
     max-width: 550px;
     margin: 0 auto;
 }
-
 .new {
     color: rgb(14, 1, 1);
     background-color: #00FF88;
@@ -193,7 +191,7 @@ nav ul li a {
 }
 
 .main-container .card-item {
-    background-color: rgb(14, 14, 79);
+    background-color: rgb(43, 10, 79);
     border-radius: 20px;
     padding: 30px 25px;
     text-align: left;
@@ -220,7 +218,60 @@ nav ul li a {
     font-size: 1rem;
     font-weight: 400;
 }
+.host-sec{
+    max-width: 1400px;
+    margin:0 auto;
+    text-align: center;
+}
+.host-sec h1{
+    font-size: 3rem;
+    font-weight: 700;
+}
+.host-sec h2{
+    font-size: 2rem;
+    font-weight: 700;
+}
+.host-sec p{
+    font-weight: 400;
+    font-size: 1rem;
+}
+.host{
+    max-width: 1400px;
+    margin: 0 auto;
+    background-color: rgb(53, 21, 88);
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    gap: 30px;
+}
 
+.host-image{
+    flex: 1;
+}
+
+.host-details{
+    flex: 4;
+    justify-content: flex-start;
+    text-align: left;
+}
+.icon-circle{
+    width: 35px;
+    height: 35px;
+    border: 2px solid rgb(195, 89, 168);
+    border-radius: 50%;
+    background-color:rgb(44, 8, 78);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+.image{
+    gap:20px;
+}
+.icon-circle img{
+    width: 22px;
+    height: 22px;
+}
 /* Responsive design */
 @media screen and (max-width:576px) {
     .hamburger {
@@ -272,4 +323,9 @@ nav ul li a {
     .container {
         padding: 40px 15px;
     }
+    .host{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+}
+
 }
